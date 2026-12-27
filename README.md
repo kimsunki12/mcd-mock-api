@@ -4,6 +4,7 @@ Sendbird(Delight AI) 과제용 **가짜 데이터**입니다. 실제 맥도날�
 
 - 주문 조회: `GET /orders/{주문번호}-{휴대폰 끝 4자리}.json` (조합이 틀리면 404 = 인증 실패)
 - 한정판 재고: `GET /stock/chiikawa3.json`
+- 매장 확인 요청(가짜 접수): `GET /store-check/{주문번호}.json`
 
 | 주문번호 | 끝 4자리 | 상황 |
 |---|---|---|
