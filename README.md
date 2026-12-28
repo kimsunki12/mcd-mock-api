@@ -3,7 +3,7 @@
 Sendbird(Delight AI) 과제용 **가짜 데이터**입니다. 실제 맥도날드와 관계없고, 실제 주문·개인정보가 없습니다.
 
 - 주문 조회: `GET /orders/{주문번호}-{휴대폰 끝 4자리}.json` (조합이 틀리면 404 = 인증 실패)
-- 한정판 재고: `GET /stock/chiikawa3.json`
+- 한정판 재고: `GET /stock/{product_code}.json` (지금 데이터: `chiikawa3.json`, `winter1.json`. 새 한정판 코드를 쓰려면 같은 형식의 파일을 추가해야 조회됨. `updated_at`은 날짜까지 포함한 ISO 형식)
 - 매장 확인 요청(가짜 접수): `GET /store-check/{주문번호}.json`
 
 | 주문번호 | 끝 4자리 | 상황 |
